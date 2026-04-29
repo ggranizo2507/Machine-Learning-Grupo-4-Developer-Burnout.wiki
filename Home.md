@@ -1,25 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📚 Wiki — Predicción de Burnout en Desarrolladores | ML Grupo 4</h1>
-<p>Bienvenido a la documentación extendida del proyecto. Este Wiki complementa el README
-con información detallada sobre decisiones metodológicas, el dataset, guías de
-reproducibilidad y análisis de resultados de clasificación y regresión.</p>
-<hr>
-<h2>📋 Páginas del Wiki</h2>
-
-Página | Descripción
--- | --
-🏠 Home | Esta página — índice general
-📊 Dataset | Variables, Feature Engineering, distribución de clases y limitaciones
-🔬 Decisiones Metodológicas | Justificación técnica de cada decisión del pipeline
-🚀 Guía de Reproducibilidad | Cómo ejecutar el proyecto desde cero en Colab o local
-🔵 Análisis Clasificación | Resultados y análisis de los 4 modelos de clasificación
-🔢 Análisis Regresión | Resultados y análisis de los 4 modelos de regresión
-📊 Análisis General | Resultados consolidados, comparativa y conclusiones finales
-
-</body></html><!--EndFragment-->
-</body>
-</html># 📚 Wiki — Predicción de Burnout en Desarrolladores | ML Grupo 4
+# 📚 Wiki — Predicción de Burnout en Desarrolladores | ML Grupo 4
 
 Bienvenido a la documentación extendida del proyecto. Este Wiki complementa el README
 con información detallada sobre decisiones metodológicas, el dataset, guías de
@@ -31,13 +10,13 @@ reproducibilidad y análisis de resultados de clasificación y regresión.
 
 | Página | Descripción |
 |--------|-------------|
-| [[🏠 Home](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Home)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Home) | Esta página — índice general |
-| [[📊 Dataset](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Dataset)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Dataset) | Variables, Feature Engineering, distribución de clases y limitaciones |
-| [[🔬 Decisiones Metodológicas](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Decisiones%E2%80%90Metodol%C3%B3gicas)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Decisiones%E2%80%90Metodol%C3%B3gicas) | Justificación técnica de cada decisión del pipeline |
-| [[🚀 Guía de Reproducibilidad](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Gu%C3%ADa%E2%80%90de%E2%80%90Reproducibilidad)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Gu%C3%ADa%E2%80%90de%E2%80%90Reproducibilidad) | Cómo ejecutar el proyecto desde cero en Colab o local |
-| [[🔵 Análisis Clasificación](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Clasificaci%C3%B3n)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Clasificaci%C3%B3n) | Resultados y análisis de los 4 modelos de clasificación |
-| [[🔢 Análisis Regresión](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Regresi%C3%B3n)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Regresi%C3%B3n) | Resultados y análisis de los 4 modelos de regresión |
-| [[📊 Análisis General](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-General)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-General) | Resultados consolidados, comparativa y conclusiones finales |
+| [🏠 Home](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Home) | Esta página — índice general |
+| [📊 Dataset](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Dataset) | Variables, Feature Engineering, distribución de clases y limitaciones |
+| [🔬 Decisiones Metodológicas](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Decisiones%E2%80%90Metodol%C3%B3gicas) | Justificación técnica de cada decisión del pipeline |
+| [🚀 Guía de Reproducibilidad](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/Gu%C3%ADa%E2%80%90de%E2%80%90Reproducibilidad) | Cómo ejecutar el proyecto desde cero en Colab o local |
+| [🔵 Análisis Clasificación](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Clasificaci%C3%B3n) | Resultados y análisis de los 4 modelos de clasificación |
+| [🔢 Análisis Regresión](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-Regresi%C3%B3n) | Resultados y análisis de los 4 modelos de regresión |
+| [📊 Análisis General](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/wiki/An%C3%A1lisis-General) | Resultados consolidados, comparativa y conclusiones finales |
 
 ---
 
@@ -113,9 +92,9 @@ AUC-ROC = 1.0000                   R² ≈ 0.796
 
 ## 🔗 Enlaces rápidos
 
-- 📓 [[Ver Notebook con gráficos](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)
-- ▶️ [[Ejecutar en Google Colab](https://colab.research.google.com/github/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)](https://colab.research.google.com/github/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)
-- 📄 [[README del proyecto](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout)](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout)
+- 📓 [Ver Notebook con gráficos](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)
+- ▶️ [Ejecutar en Google Colab](https://colab.research.google.com/github/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout/blob/main/Prediccion_agotamiento_desarrollador_clasificacion_ML_S2.ipynb)
+- 📄 [README del proyecto](https://github.com/ggranizo2507/Machine-Learning-Grupo-4-Developer-Burnout)
 
 ---
 
