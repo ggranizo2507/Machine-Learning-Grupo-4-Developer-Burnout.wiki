@@ -16,8 +16,8 @@ cuantitativa de la intensidad del estrés.
 | **Tipo de salida** | Categoría discreta | Valor numérico continuo |
 | **Modelos evaluados** | LR, DT, RF, GB | Ridge, RF, GB, SVR |
 | **Mejor modelo** | Gradient Boosting | Ridge Regression |
-| **Métrica principal** | AUC-ROC = 1.0000 | R² ≈ 0.796 |
-| **Métrica secundaria** | F1-Score = 0.9934 | RMSE ≈ 10.39 |
+| **Métrica principal** | AUC-ROC = 1.0000 | R² = 0.7961 |
+| **Métrica secundaria** | F1-Score = 0.9934 | RMSE = 10.3887 |
 | **Utilidad principal** | Clasificar el riesgo de burnout | Cuantificar la intensidad del estrés |
 | **Aplicación práctica** | Alertas y categorización | Monitoreo continuo y tendencias |
 
