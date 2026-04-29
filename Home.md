@@ -1,22 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📚 Wiki — Predicción de Burnout en Desarrolladores | ML Grupo 4</h1>
-<p>Bienvenido a la documentación extendida del proyecto. Este Wiki complementa el README
-con información detallada sobre decisiones metodológicas, el dataset, guías de
-reproducibilidad y análisis de resultados de clasificación y regresión.</p>
-<hr>
-<h2>📋 Páginas del Wiki</h2>
-
-Página | Descripción
--- | --
-🏠 Home | Esta página — índice general
-📊 Dataset | Variables, Feature Engineering, distribución de clases y limitaciones
-🔬 Decisiones Metodológicas | Justificación técnica de cada decisión del pipeline
-🚀 Guía de Reproducibilidad | Cómo ejecutar el proyecto desde cero en Colab o local
-🔵 Análisis Clasificación | Resultados y análisis de los 4 modelos de clasificación
-🔢 Análisis Regresión | Resultados y análisis de los 4 modelos de regresión
-📊 Análisis General | Resultados consolidados, comparativa y conclusiones finales
-
 </body></html><!--EndFragment-->
 </body>
 </html># 📚 Wiki — Predicción de Burnout en Desarrolladores | ML Grupo 4
