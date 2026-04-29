@@ -39,10 +39,10 @@ clasificación al proporcionar una estimación **cuantitativa y granular** del e
 
 | Modelo | MAE | MSE | RMSE | R² |
 |--------|:---:|:---:|:----:|:--:|
-| **Ridge Regression** | ~8.24 | ~107.9 | ~10.39 | **~0.796** |
-| Gradient Boosting Reg. | — | — | ~10.77 | ~0.781 |
-| SVR | — | — | ~11.06 | ~0.769 |
-| Random Forest Regressor | — | — | ~11.35 | ~0.756 |
+| **Ridge Regression** | 8.2363 | 107.89 | 10.3887 | **0.7961** |
+| Gradient Boosting Reg. | 8.6054 | 115.91 | 10.7675 | 0.7810 |
+| SVR | 8.8256 | 122.25 | 11.0567 | 0.7691 |
+| Random Forest Regressor | 9.1132 | 133.51 | 11.3543 | 0.7565 |
 
 > Los valores exactos dependen de la ejecución — consultar el Paso 4 del notebook
 > para los números precisos de tu ejecución.
